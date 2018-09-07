@@ -1,5 +1,3 @@
-# PROFILE Service
-
 ## Click to show my favorite subjects.
 ### GET /profile/favorite/{id}
 	 Res: {
