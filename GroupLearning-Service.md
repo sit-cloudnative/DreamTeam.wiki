@@ -19,17 +19,17 @@
 		roomId: int
 		roomLeader: long
 		Members: [{
-		studentId: long
-		Name: String
-		redirectUrl: String
+		    studentId: long
+		    Name: String
 		}]	
+                redirectUrl: String
 	}
 ## List members in the room
 ### GET /grouplearning/party/member/{roompin}
 	Res: {
 		Members: [{
-		studentId: long
-		Name: String
+		    studentId: long
+		    Name: String
 		}]
 	}
 ## Leave from a group
@@ -51,5 +51,5 @@
 	Res: {
 		videoTime: int
 		videoId: int
-	type: String eg.paused, played
+	        type: String eg.paused, played
 	}
