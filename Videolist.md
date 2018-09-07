@@ -9,8 +9,7 @@
         }]
     }
 ## Click to watch the video.
-### Get /video/{videoId}
-	
+### Get /video/{videoId}	
 	Res: {
 	avgTime: int
 	watched: int
