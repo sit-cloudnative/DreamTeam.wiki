@@ -1,5 +1,6 @@
 ### GET /comment/{videoId}
-	**Res**: 
+	**Res** 
+: 
         comment: [{
 		    commentId: int
 	    	content: String
