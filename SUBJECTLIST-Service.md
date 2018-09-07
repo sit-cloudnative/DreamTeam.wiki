@@ -23,4 +23,4 @@
 			subjectName: String
                         isFavorite: boolean
             }]
-   }
+    }
