@@ -9,13 +9,14 @@
         }]
     }
 ## Click to watch the video.
-### Get /video/{videoId}	
+### Get /video/{videoId}
+	
 	Res: {
-	avgTime: int
-	watched: int
-	lecturer: String
-	videoName: String
-	room: String
-	period: String
-	videoPath: String
+        avgTime: int
+        watched: int
+        lecturer: String
+        videoName: String
+        room: String
+        period: String
+        videoPath: String
     }
