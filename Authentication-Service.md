@@ -5,7 +5,7 @@
         password: String}
     Res: {
 	    studentId: long
-}
+    }
 
 ## Logout
 ### GET /authentication/logout/{id}
