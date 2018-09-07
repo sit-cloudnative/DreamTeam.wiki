@@ -2,7 +2,7 @@
 ## POST /authentication/login
 	Req: {
         username: String
-        password: String}
+        password: String
     Res: {
 	    studentId: long
     }
