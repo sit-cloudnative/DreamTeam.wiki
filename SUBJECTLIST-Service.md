@@ -21,6 +21,6 @@
 		Curriculum: [{
 			subjectId: String
 			subjectName: String
-isFavorite: boolean
-}]
-}
+                        isFavorite: boolean
+            }]
+   }
