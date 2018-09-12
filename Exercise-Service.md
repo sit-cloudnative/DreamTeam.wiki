@@ -48,13 +48,4 @@
         Status: boolean
     }
 
-### Get /history/{studentId}
-	Res: {
-        HistoryList: [{
-            videoId: int
-            videoName: String
-            lecturer: String
-            videoThumbnail: String
-            checkPoint: int
-        }]
-    }
+
