@@ -15,12 +15,3 @@
             }]
     }
 
-## Click to browse all videos in the curriculum.
-### Get /subjectlist/curriculum/{curriculum}
-	Res: {
-		Curriculum: [{
-			subjectId: String
-			subjectName: String
-                        isFavorite: boolean
-            }]
-    }
