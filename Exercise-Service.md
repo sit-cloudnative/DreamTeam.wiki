@@ -48,4 +48,17 @@
         Status: boolean
     }
 
-
+### GET /exercise/{subjectId}
+	Req: {
+		studentId: long
+    }
+    Res: {
+	exerciseList: [{
+		exerciseId: int
+		exerciseName: String
+		isDone: boolean
+		dueDate: timestamp
+		openDate:timestamp
+		subjectId: int
+        }]
+    }
