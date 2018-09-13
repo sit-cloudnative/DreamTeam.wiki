@@ -5,7 +5,7 @@
 	    	        content: String
 		        postUserId: long
                  }]
-             }
+        }
 ### POST /comment
 	Req: {
 		Content: String
