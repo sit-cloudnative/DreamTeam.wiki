@@ -1,10 +1,11 @@
 ### GET /comment/{videoId}
-	Res: 
-        comment: [{
-		    commentId: int
-	    	content: String
-		    postUserInt: long
-         }]
+	Res: {
+                comment: [{
+		        commentId: int
+	    	        content: String
+		        postUserId: long
+                 }]
+             }
 ### POST /comment
 	Req: {
 		Content: String
