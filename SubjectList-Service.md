@@ -10,8 +10,10 @@
 ### Get /subjectlist/curriculum
 	Res: {
 		Curriculum: [{
-			curriculumId: String
-			curriculumName: String
+			curriculumId: String,
+			curriculumName: String,
+                        curriculumCode: String,
+                        curriculumDescription: String
             }]
     }
 
