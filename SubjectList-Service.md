@@ -12,8 +12,8 @@
 		Curriculum: [{
 			curriculumId: String,
 			curriculumName: String,
-                        curriculumCode: String,
-                        curriculumDescription: String
+                    curriculumCode: String,
+                    curriculumDescription: String
             }]
     }
 
