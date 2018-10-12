@@ -1,7 +1,7 @@
 ### GET /comment/{videoId}
 	Res: {
                 comment: [{
-		        commentId: int
+		        commentId: long
 	    	        content: String
 		        postUserId: long
                  }]
