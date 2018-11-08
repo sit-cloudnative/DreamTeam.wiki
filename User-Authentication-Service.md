@@ -1,5 +1,6 @@
-## Login
-## POST /authentication/login
+## Authentication Service
+### Login
+#### POST /authentication/login
 	Req: {
         username: String
         password: String
@@ -7,6 +8,6 @@
 	    studentId: long
     }
 
-## Logout
-### GET /authentication/logout/{id}
+### Logout
+#### GET /authentication/logout/{id}
 	res : redirect to Login page
