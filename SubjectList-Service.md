@@ -1,19 +1,18 @@
-### Get /subjectlist/curriculum/{curriculum}
+### Get /curriculum/{curriculumId}/subjects
 	Res: {
 		Subject: [{
 			subjectId: String
 			subjectName: String
 			isFavorite: boolean
-            }]
-    }
+                }]
+        }
 ## Click to show a list of the curriculums.  
-### Get /subjectlist/curriculum
+### Get /subjects
 	Res: {
-		Curriculum: [{
-			curriculumId: String,
-			curriculumName: String,
-                    curriculumCode: String,
-                    curriculumDescription: String
-            }]
-    }
+		Subject: [{
+			subjectId: String
+			subjectName: String
+			isFavorite: boolean
+                }]
+        }
 
