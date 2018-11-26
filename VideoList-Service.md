@@ -8,7 +8,7 @@
 		        videoThumnail: String
                }]
         }
-## Get /video/{videoId}
+## GET /video/{videoId}
 ### Use to show video by specific video
 	Res: {
                 avgTime: int
